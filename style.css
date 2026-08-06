@@ -1,0 +1,39 @@
+/* Background */
+.stApp {
+    background-color: #F8F9FA;
+}
+
+/* Title */
+h1 {
+    color: #FF6B35;
+    text-align: center;
+}
+
+/* Subtitle */
+p {
+    text-align: center;
+}
+
+/* Recipe Card */
+.recipe-card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.12);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.stButton > button {
+    width: 100%;
+    border-radius: 10px;
+    background-color: #FF6B35;
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+.stButton > button:hover {
+    background-color: #E85D2A;
+}
